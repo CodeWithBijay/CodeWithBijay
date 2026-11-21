@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Bijay Paudel — Analytics and Data Engineer. Pipeline: sources, Python, PostgreSQL raw, cleaned, reporting, dashboard.">
+  <defs>
+    <pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7dd3fc" stroke-opacity=".06"/></pattern>
+    <pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#7dd3fc" stroke-opacity=".13"/></pattern>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7dd3fc"/></marker>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+      .fl{stroke-dasharray:4 6;animation:d 1.2s linear infinite}@keyframes d{to{stroke-dashoffset:-20}}
+      .dot{animation:blink 1.6s steps(2) infinite}@keyframes blink{50%{opacity:.25}}
+      .cur{animation:blink 1s steps(2) infinite}
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="#071a2c"/><rect width="1200" height="300" fill="url(#g1)"/><rect width="1200" height="300" fill="url(#g2)"/>
+  <rect x="14" y="14" width="1172" height="272" fill="none" stroke="#7dd3fc" stroke-opacity=".35"/>
+  <path d="M8 20V8H20M1180 292H1192V280" fill="none" stroke="#5eead4" stroke-width="2"/>
+
+  <text x="60" y="66" class="m" font-size="13" letter-spacing="2" fill="#7dd3fc">SHEET 01 · GITHUB PROFILE</text>
+  <text x="56" y="140" class="t" font-size="72" font-weight="800" fill="#e6f1fb" letter-spacing="-1">BIJAY</text>
+  <text x="56" y="210" class="t" font-size="72" font-weight="800" fill="none" stroke="#5eead4" stroke-width="2" letter-spacing="-1">PAUDEL<tspan fill="#5eead4" stroke="none">.</tspan></text>
+  <text x="60" y="248" class="m" font-size="17" fill="#7dd3fc">Analytics &amp; Data Engineer<tspan class="cur" fill="#5eead4">▍</tspan></text>
+  <text x="60" y="272" class="m" font-size="12" fill="#5f84a3">SQL · Python · PostgreSQL · GitHub Actions · Power BI</text>
+
+  <g transform="translate(560 70)">
+    <text x="0" y="0" class="m" font-size="11" letter-spacing="1.5" fill="#8fb0cc">FIG. 01 — HOW I BUILD A PIPELINE</text>
+    <g fill="none" stroke="#7dd3fc" stroke-width="1.4">
+      <path class="fl" d="M96 60H120" marker-end="url(#ar)"/><path class="fl" d="M96 120H120" marker-end="url(#ar)"/>
+      <path class="fl" d="M206 90H230" marker-end="url(#ar)"/><path class="fl" d="M436 90H460" marker-end="url(#ar)"/>
+    </g>
+    <g class="m" font-size="12" fill="#e6f1fb" text-anchor="middle">
+      <rect x="0" y="42" width="96" height="36" fill="#0b2238" stroke="#7dd3fc"/><text x="48" y="65">Jotform API</text>
+      <rect x="0" y="102" width="96" height="36" fill="#0b2238" stroke="#7dd3fc"/><text x="48" y="125">CSV / files</text>
+      <rect x="122" y="42" width="84" height="96" fill="#0b2238" stroke="#7dd3fc"/><text x="164" y="86">Python</text><text x="164" y="102" fill="#8fb0cc" font-size="9">extract · load</text>
+      <text x="232" y="28" text-anchor="start" fill="#8fb0cc" font-size="10" letter-spacing="1">POSTGRESQL</text>
+      <rect x="232" y="36" width="204" height="108" fill="#0b2238" stroke="#5eead4" stroke-width="1.5"/>
+      <rect x="244" y="48" width="180" height="24" fill="none" stroke="#f59e0b"/><text x="334" y="65">raw</text>
+      <rect x="244" y="78" width="180" height="24" fill="none" stroke="#60a5fa"/><text x="334" y="95">cleaned</text>
+      <rect x="244" y="108" width="180" height="24" fill="none" stroke="#5eead4"/><text x="334" y="125">reporting</text>
+      <rect x="462" y="66" width="120" height="48" fill="#0b2238" stroke="#7dd3fc"/><text x="522" y="88">Dashboard</text><text x="522" y="104" fill="#8fb0cc" font-size="10">+ donor reports</text>
+    </g>
+    <path d="M0 176H582" stroke="#8fb0cc" stroke-opacity=".5" stroke-dasharray="2 4"/>
+    <text x="0" y="194" class="m" font-size="10" letter-spacing="1.5" fill="#8fb0cc">ORCHESTRATION · GITHUB ACTIONS · RUNS NIGHTLY</text>
+    <circle class="dot" cx="560" cy="0" r="4" fill="#34d399"/><text x="548" y="4" class="m" font-size="10" fill="#34d399" text-anchor="end">OPEN TO ROLES</text>
+  </g>
+</svg>
