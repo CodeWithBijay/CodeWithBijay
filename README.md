@@ -6,6 +6,13 @@
 
 🎓 **M.S. in Informatics (Analytics), Saint Louis University, December 2026** · Volunteer Data Engineer at St. Louis HELP
 
+## 🏆 Awards
+
+Portfolio website recognition from [Shemoqmedi](https://www.shemoqmedi.space/sites/bijay-paudel-data-analyst-analytics-engineer-portfolio):
+
+<a href="https://www.shemoqmedi.space/sites/bijay-paudel-data-analyst-analytics-engineer-portfolio"><img src="https://www.shemoqmedi.space/badge/bijay-paudel-data-analyst-analytics-engineer-portfolio-hm-2026-12-14" alt="Shemoqmedi Honorable Mention" height="60"></a>
+<a href="https://www.shemoqmedi.space/sites/bijay-paudel-data-analyst-analytics-engineer-portfolio"><img src="https://www.shemoqmedi.space/badge/bijay-paudel-data-analyst-analytics-engineer-portfolio-f100-022" alt="Shemoqmedi First 100, Honorary No. 022" height="60"></a>
+
 ## 🎯 Can you beat the fraud queue?
 
 You have time to review **one** alert. Which do you pick?
