@@ -4,6 +4,8 @@
 
 [![Website](https://img.shields.io/badge/Website-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.bijay-paudel.com.np) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/b-paudel/) [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-b45309?style=for-the-badge&logo=readthedocs&logoColor=white)](https://www.bijay-paudel.com.np/resume.pdf) [![Email](https://img.shields.io/badge/Email-c5221f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mr.bijaypaudel@gmail.com)
 
+🎓 **M.S. in Informatics (Analytics), Saint Louis University, December 2026** · Volunteer Data Engineer at St. Louis HELP
+
 ## 🎯 Can you beat the fraud queue?
 
 You have time to review **one** alert. Which do you pick?
@@ -79,6 +81,21 @@ My website logs its own visits without cookies and turns them into a public stat
 - Each run is logged, and raw events are deleted after 90 days
 
 [Case study](https://www.bijay-paudel.com.np/#work/pipeline)
+
+</details>
+
+<details>
+<summary>▶️ <code>SELECT * FROM projects WHERE topic = 'dp600';</code></summary>
+<br>
+
+DP-600 Practice Lab is my free, unofficial study app for Microsoft's DP-600 (Fabric Analytics Engineer) exam. It is not real exam content.
+
+- 1,452 practice questions across 60 topics
+- Lessons, a mock exam and flashcards
+- SQL, KQL and DAX drills, with 36 hands-on lab tasks
+- Extra questions, flashcards and cheat sheet by mattamundson (dp600-stark-v2), used with permission
+
+[Live app](https://dp600.paudelbijay.com) · [Code](https://github.com/CodeWithBijay/dp600)
 
 </details>
 
