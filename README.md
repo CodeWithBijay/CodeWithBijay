@@ -2,88 +2,137 @@
   <img src="./assets/banner.svg" alt="Bijay Paudel — Analytics & Data Engineer" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://www.bijay-paudel.com.np"><img src="https://img.shields.io/badge/Website-bijay--paudel.com.np-5eead4?style=flat-square&labelColor=071a2c" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/b-paudel/"><img src="https://img.shields.io/badge/LinkedIn-b--paudel-7dd3fc?style=flat-square&logo=linkedin&logoColor=white&labelColor=071a2c" alt="LinkedIn"></a>
-  <a href="https://www.bijay-paudel.com.np/resume.pdf"><img src="https://img.shields.io/badge/Résumé-PDF-fbbf24?style=flat-square&labelColor=071a2c" alt="Résumé"></a>
-  <a href="mailto:mr.bijaypaudel@gmail.com"><img src="https://img.shields.io/badge/Email-mr.bijaypaudel%40gmail.com-c4b5fd?style=flat-square&logo=gmail&logoColor=white&labelColor=071a2c" alt="Email"></a>
-</p>
+[![Website](https://img.shields.io/badge/Website-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.bijay-paudel.com.np) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/b-paudel/) [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-b45309?style=for-the-badge&logo=readthedocs&logoColor=white)](https://www.bijay-paudel.com.np/resume.pdf) [![Email](https://img.shields.io/badge/Email-c5221f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mr.bijaypaudel@gmail.com)
 
-## 👋 Hi, I'm Bijay
+## 🎯 Can you beat the fraud queue?
 
-I'm an **analytics and data engineer**. I build **reliable data pipelines** and **clean, tested data models** that teams can trust for analytics.
+You have time to review **one** alert. Which do you pick?
 
-- 🎓 **M.S. Informatics (Analytics)** at Saint Louis University · graduating **December 2026**
-- 🛠️ **Volunteer Data Engineer** at **St. Louis HELP**, building the nonprofit's nightly data pipeline
-- ✍️ Writing **[field notes](https://www.bijay-paudel.com.np/#/blog)** on data engineering and AI
-- 🔍 **Open to analytics & data engineering roles**
+| Alert | Amount | Chance it's fraud |
+|---|---|---|
+| 🅰️ | $900 | 5% |
+| 🅱️ | $300 | 40% |
 
----
+<details>
+<summary><b>I pick 🅰️, the bigger amount</b></summary>
+<br>
 
-## 🏗️ How I build a pipeline
+❌ Not the best pick. Its expected loss is $900 × 5% = **$45**.
+
+</details>
+
+<details>
+<summary><b>I pick 🅱️, the riskier one</b></summary>
+<br>
+
+✅ Good call. Its expected loss is $300 × 40% = **$120**. My fraud project ranks alerts this way.
+
+</details>
+
+*These two alerts are made-up examples.*
+
+## 💻 Query me
+
+*Click a query to run it.*
+
+<details>
+<summary>▶️ <code>SELECT * FROM projects WHERE topic = 'fraud';</code></summary>
+<br>
+
+Fraud teams often get more alerts than they can review. This app helps a team decide which alerts to check first and whether tomorrow's volume will exceed its capacity. It was my master's research project at Saint Louis University, built by a team of two. I worked on the data pipeline, features, time split, leakage checks and app.
+
+- **Data:** 590,540 card transactions from the public IEEE-CIS dataset in PostgreSQL, with generated customer, account and device IDs
+- **Features:** customer behaviour calculated in SQL using only earlier transactions
+- **Models:** logistic regression for fraud probability and Poisson regression to forecast alert volume
+- **App:** a Streamlit queue ranked by expected exposure, with alert explanations, what-if scenarios, analyst decision logging and an AI assistant
+- **Results:** 32.7% of fraud dollars caught at 50 reviews a day, compared with 19.7% for largest-amount-first
+- **Limits:** built as a classroom demonstration; it under-forecasts sudden spikes and is weaker for some products and debit cards
+
+[Live app](https://fraud-operations-decision-intelligence-group4.streamlit.app/) (sign-in required) · [Case study](https://www.bijay-paudel.com.np/#work/fraud)
+
+[Code](https://github.com/CodeWithBijay/fraud-operations-decision-intelligence)
+
+</details>
+
+<details>
+<summary>▶️ <code>SELECT * FROM projects WHERE topic = 'nonprofit';</code></summary>
+<br>
+
+St. Louis HELP lends donated medical equipment free of charge. Its data sat inside online form submissions, so reporting was manual and slow. As a volunteer data engineer, I'm building a pipeline to automate it. *(In progress; the code is private.)*
+
+- A nightly Python job pulls new submissions from the Jotform API, scheduled with GitHub Actions
+- **Raw** keeps data as it arrived, **cleaned** types and de-duplicates it, and **reporting** shapes it for use
+- The reporting layer feeds an impact dashboard and donor reports, so their numbers match
+
+[Case study](https://www.bijay-paudel.com.np/#work/help)
+
+</details>
+
+<details>
+<summary>▶️ <code>SELECT * FROM projects WHERE topic = 'this_website';</code></summary>
+<br>
+
+My website logs its own visits without cookies and turns them into a public stats dashboard.
+
+- Page views are stored in PostgreSQL, with bots filtered out and no IP addresses saved
+- A nightly GitHub Actions job rebuilds the last three days of reporting tables, so re-runs are safe
+- Each run is logged, and raw events are deleted after 90 days
+
+[Case study](https://www.bijay-paudel.com.np/#work/pipeline)
+
+</details>
+
+<details>
+<summary>▶️ <code>SELECT * FROM toolbox;</code></summary>
+<br>
+
+**`raw`**<br>
+![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
+![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0078d4?style=for-the-badge)
+
+**`cleaned`**<br>
+![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-ff3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-117865?style=for-the-badge)
+![Azure Synapse](https://img.shields.io/badge/Azure%20Synapse-0078d4?style=for-the-badge)
+
+**`reporting`**<br>
+![Power BI](https://img.shields.io/badge/Power%20BI-b7791f?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-e97627?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-ff4b4b?style=for-the-badge&logo=streamlit&logoColor=white)
+![Excel (VBA)](https://img.shields.io/badge/Excel%20%28VBA%29-217346?style=for-the-badge)
+![R](https://img.shields.io/badge/R-276dc3?style=for-the-badge&logo=r&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-f37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+</details>
+
+<details>
+<summary>▶️ <code>SELECT * FROM writing;</code></summary>
+<br>
+
+- [1 API call → 8 layers: how a company's AI feature grows up](https://www.bijay-paudel.com.np/#blog/llm-layers)
+
+</details>
+
+<details>
+<summary>▶️ <code>SELECT * FROM certifications;</code></summary>
+<br>
+
+- Advanced SQL Data Analysis and Computer Science Career Path, Codecademy
+- Digital Strategy Certificate, Excelerate (2025)
+- Front-End Web UI Frameworks (Bootstrap 4 & React), University of Hong Kong
+
+</details>
+
+## 🔁 How I work
 
 ```mermaid
 flowchart LR
-    A[Jotform API / CSV] --> B[Python<br/>extract · load]
-    B --> C[(raw)]
-    C --> D[(cleaned)]
-    D --> E[(reporting)]
-    E --> F[Dashboard +<br/>donor reports]
-    G{{GitHub Actions<br/>nightly}} -.-> B
-    D -. data tests .-> D
+    A[raw] --> B[cleaned] --> C[reporting] --> D[decisions]
 ```
 
-**raw** keeps data exactly as it arrived · **cleaned** is typed, standardised and de-duplicated · **reporting** is shaped for dashboards.
-
----
-
-## 📂 Featured work
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[Fraud Operations Decision Intelligence](https://github.com/CodeWithBijay/fraud-operations-decision-intelligence)** · [case study](https://www.bijay-paudel.com.np/#work/fraud) | Ranks fraud alerts by expected exposure: **32.7%** of fraud dollars caught at 50 reviews/day vs 19.7% for largest-amount-first, across **590,540** transactions | PostgreSQL · Python · scikit-learn · Streamlit |
-| **St. Louis HELP impact dashboard** · [case study](https://www.bijay-paudel.com.np/#work/help) | Nightly pipeline from form submissions into a three-layer PostgreSQL warehouse, feeding an impact dashboard and automatic donor reports | Python · PostgreSQL · GitHub Actions · Jotform API |
-| **[datawithbijay-](https://github.com/CodeWithBijay/datawithbijay-)** | My portfolio site, with an AI assistant (Pixel) and SQL-style page loaders | Next.js · TypeScript · Gemini API |
-
----
-
-## 🧰 Toolbox
-
-**Data engineering**<br>
-![SQL](https://img.shields.io/badge/SQL-0b2238?style=for-the-badge&logo=databricks&logoColor=5eead4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b2238?style=for-the-badge&logo=postgresql&logoColor=7dd3fc)
-![Python](https://img.shields.io/badge/Python-0b2238?style=for-the-badge&logo=python&logoColor=fbbf24)
-![pandas](https://img.shields.io/badge/pandas-0b2238?style=for-the-badge&logo=pandas&logoColor=c4b5fd)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b2238?style=for-the-badge&logo=githubactions&logoColor=7dd3fc)
-![Git](https://img.shields.io/badge/Git-0b2238?style=for-the-badge&logo=git&logoColor=f97316)
-
-**Cloud & platforms**<br>
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0b2238?style=for-the-badge&logoColor=5eead4)
-![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0b2238?style=for-the-badge&logoColor=7dd3fc)
-![Azure Synapse](https://img.shields.io/badge/Azure_Synapse-0b2238?style=for-the-badge&logoColor=7dd3fc)
-![Databricks](https://img.shields.io/badge/Databricks-0b2238?style=for-the-badge&logo=databricks&logoColor=f87171)
-
-**Analytics & BI**<br>
-![Power BI](https://img.shields.io/badge/Power_BI-0b2238?style=for-the-badge&logoColor=fbbf24)
-![Tableau](https://img.shields.io/badge/Tableau-0b2238?style=for-the-badge&logoColor=7dd3fc)
-![Streamlit](https://img.shields.io/badge/Streamlit-0b2238?style=for-the-badge&logo=streamlit&logoColor=f87171)
-![R](https://img.shields.io/badge/R-0b2238?style=for-the-badge&logo=r&logoColor=7dd3fc)
-![Jupyter](https://img.shields.io/badge/Jupyter-0b2238?style=for-the-badge&logo=jupyter&logoColor=f97316)
-![Excel](https://img.shields.io/badge/Excel_(VBA)-0b2238?style=for-the-badge&logoColor=5eead4)
-
----
-
-## ✍️ Latest writing
-
-- **[1 API call → 8 layers: how a company's AI feature grows up](https://www.bijay-paudel.com.np/#blog/llm-layers)** — the layers that turn a single model call into a production AI feature, and why most of them are data engineering.
-
----
-
-## 📈 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CodeWithBijay&show_icons=true&hide_border=true&bg_color=071a2c&title_color=5eead4&text_color=c9dcee&icon_color=7dd3fc&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithBijay&layout=compact&hide_border=true&bg_color=071a2c&title_color=5eead4&text_color=c9dcee" alt="Top languages">
-</p>
-
-<p align="center"><sub>Built by Bijay Paudel · <a href="https://www.bijay-paudel.com.np">bijay-paudel.com.np</a></sub></p>
+**Open to analytics and data engineering roles.**
