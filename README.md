@@ -139,6 +139,7 @@ DP-600 Practice Lab is my free, unofficial study app for Microsoft's DP-600 (Fab
 <summary>▶️ <code>SELECT * FROM certifications;</code></summary>
 <br>
 
+- Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), December 2026
 - Advanced SQL Data Analysis and Computer Science Career Path, Codecademy
 - Digital Strategy Certificate, Excelerate (2025)
 - Front-End Web UI Frameworks (Bootstrap 4 & React), University of Hong Kong
